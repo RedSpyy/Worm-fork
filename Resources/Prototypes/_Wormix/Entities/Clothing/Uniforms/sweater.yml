@@ -1,0 +1,112 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterElegantBlack
+  name: elegant black sweater
+  description: Elegant black sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterblack.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterblack.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterElegantBlue
+  name: elegant blue sweater.
+  description: Elegant blue sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterblue.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterblue.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterElegantGreen
+  name: elegant green sweater.
+  description: Elegant green sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweatergreen.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweatergreen.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterElegantRainbow
+  name: elegant rainbow sweater.
+  description: Elegant rainbow sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterrainbow.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterrainbow.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterElegantRed
+  name: elegant red sweater.
+  description: Elegant red sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterred.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/elegantsweaterred.rsi
+
+
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterBlack
+  name: black sweater
+  description: Black sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterblack.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterblack.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterBlue
+  name: blue sweater.
+  description: Blue sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterblue.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterblue.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterGreen
+  name: green sweater.
+  description: Green sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweatergreen.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweatergreen.rsi
+
+# Нужен нормальный спрайт, прислан почему-то дубликат под другим именем
+#- type: entity
+#  parent: ClothingUniformBase
+#  id: ClothingUniformSweaterRainbow
+#  name: rainbow sweater.
+#  description: Rainbow sweater.
+#  components:
+#  - type: Sprite
+#    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterrainbow.rsi
+#  - type: Clothing
+#    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterrainbow.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSweaterRed
+  name: red sweater.
+  description: Red sweater.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterred.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/sweater/sweaterred.rsi
