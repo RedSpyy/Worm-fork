@@ -1,0 +1,55 @@
+# Платья
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformEveningDressBlack
+  name: black evening dress
+  description: Very nice black evening dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressblack.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressblack.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformEveningDressBlue
+  name: blue evening dress
+  description: Very nice blue evening dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressblue.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressblue.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformEveningDressGreen
+  name: green evening dress
+  description: Very nice green evening dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressgreens.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressgreens.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformEveningDressRed
+  name: red evening dress
+  description: Very nice red evening dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressred.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressred.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformEveningDressViolet
+  name: violet evening dress
+  description: Very nice violet evening dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressviolet.rsi
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressviolet.rsi
