@@ -53,3 +53,91 @@
     sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressviolet.rsi
   - type: Clothing
     sprite: _Wormix/Clothing/Uniforms/eveningdress/eveningdressviolet.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformDressBlue
+  name: blue dress
+  description: Blue dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    layers:
+    - state: blue-icon
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: blue-inhand-left
+      right:
+      - state: blue-inhand-right
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: blue-equipped-INNERCLOTHING
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformDressGothic
+  name: gothic dress
+  description: Gothic dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    layers:
+    - state: gothic-icon
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: gothic-inhand-left
+      right:
+      - state: gothic-inhand-right
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: gothic-equipped-INNERCLOTHING
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformDressRed
+  name: red dress
+  description: Red dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    layers:
+    - state: red-icon
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: red-inhand-left
+      right:
+      - state: red-inhand-right
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: red-equipped-INNERCLOTHING
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformDressYellow
+  name: yellow dress
+  description: Yellow dress.
+  components:
+  - type: Sprite
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    layers:
+    - state: yellow-icon
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: yellow-inhand-left
+      right:
+      - state: yellow-inhand-right
+  - type: Clothing
+    sprite: _Wormix/Clothing/Uniforms/lolitadress.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: yellow-equipped-INNERCLOTHING
